@@ -1,8 +1,8 @@
 # Agent Skills
 
-Coleção curada de skills open-source no formato `SKILL.md` para agentes de programação com IA, cobrindo Frontend, UI/UX, React, TypeScript, LGPD & Privacidade de Dados, Cybersegurança, Automação de Navegador e Geração de Vídeos com HyperFrames.
+Coleção curada de skills open-source no formato `SKILL.md` para agentes de programação com IA, cobrindo Frontend, UI/UX, React, TypeScript, LGPD & Privacidade de Dados, Cybersegurança, Documentação, Arquitetura, Apresentações (PPTX), Automação de Navegador e Geração de Vídeos com HyperFrames.
 
-## Skills Incluídas (34)
+## Skills Incluídas (39)
 
 ### Frontend, UI/UX & Design Engineering
 - `skills/design-taste-frontend` — Sistema de design frontend opinativo e gate de qualidade (`tasteskill`)
@@ -34,6 +34,13 @@ Coleção curada de skills open-source no formato `SKILL.md` para agentes de pro
 - `skills/threat-modeling-techniques` — STRIDE, árvores de ataque e avaliação de riscos alinhados à ISO 27001 / SOC 2
 - `skills/red-team-tools-and-methodology` — Metodologia de Red Team, reconhecimento e descoberta de vulnerabilidades
 - `skills/security-incident-response` — Playbook de resposta a incidentes de segurança, preservação forense, contenção e notificação de vazamentos
+
+### Documentação, Arquitetura & Apresentações
+- `skills/architecture-decision-records` — Padrões para criação e manutenção de ADRs (Architecture Decision Records)
+- `skills/mermaid-diagrams` — Diagramação de software com Mermaid (UML, C4, ER, sequência, estados e fluxogramas)
+- `skills/readme` — Geração completa de `README.md` cobrindo setup local, arquitetura e deploy
+- `skills/pptx` — Criação, edição e design de apresentações `.pptx` profissionais
+- `skills/ppt-master` — Fluxo completo de geração de decks `.pptx`, storytelling visual, templates e narração
 
 ### Vídeo & Apresentações (HyperFrames)
 - `skills/hyperframes` — Criação, edição, animação e renderização de vídeos com HyperFrames
