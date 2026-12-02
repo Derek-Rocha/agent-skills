@@ -1,8 +1,8 @@
 # Agent Skills
 
-Curated collection of open-source `SKILL.md` skills for AI coding agents, covering Frontend, UI/UX, React, TypeScript, Browser Automation, and HyperFrames Video Generation.
+Curated collection of open-source `SKILL.md` skills for AI coding agents, covering Frontend, UI/UX, React, TypeScript, LGPD & Data Privacy, Cybersecurity, Browser Automation, and HyperFrames Video Generation.
 
-## Included Skills (26)
+## Included Skills (34)
 
 ### Frontend, UI/UX & Design Engineering
 - `skills/design-taste-frontend` — Opinionated frontend design system and quality gate (`tasteskill`)
@@ -22,6 +22,18 @@ Curated collection of open-source `SKILL.md` skills for AI coding agents, coveri
 - `skills/webapp-testing` — Testing local web applications with Playwright
 - `skills/setup-ts-deep-modules` — Deep module architecture with `dependency-cruiser` in TypeScript
 - `skills/typescript-advanced-types` — Generics, conditional types, mapped types, and type-safe patterns
+
+### LGPD & Data Privacy
+- `skills/lgpd` — LGPD (Law 13,709/2018) compliance advisor: legal bases, ANPD, DPO, DPIA, consent, and data subject rights
+- `skills/scanning-for-data-privacy-issues` — Scan codebases for PII exposure, missing consent, and LGPD/GDPR/CCPA/HIPAA compliance gaps
+
+### Cybersecurity
+- `skills/security-audit` — Defensive, source-first security audit for exploitable trust-boundary vulnerabilities
+- `skills/security-reviewer` — Secure code review, SAST, secrets scanning, dependency audits, and DevSecOps
+- `skills/performing-threat-modeling-with-owasp-threat-dragon` — Threat modeling with OWASP Threat Dragon (STRIDE, LINDDUN, CIA)
+- `skills/threat-modeling-techniques` — STRIDE, attack trees, and risk assessment aligned with ISO 27001 / SOC 2
+- `skills/red-team-tools-and-methodology` — Red team methodology, reconnaissance, and vulnerability discovery
+- `skills/security-incident-response` — Security incident response playbook, forensic preservation, containment, and breach notification
 
 ### Video & Presentations (HyperFrames)
 - `skills/hyperframes` — Make, edit, animate, and render videos with HyperFrames
