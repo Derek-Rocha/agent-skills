@@ -1,8 +1,8 @@
 # Agent Skills
 
-Coleção curada de skills open-source no formato `SKILL.md` para agentes de programação com IA, cobrindo Frontend, UI/UX, React, TypeScript, LGPD & Privacidade de Dados, Cybersegurança, Documentação, Arquitetura, Apresentações (PPTX), Automação de Navegador e Geração de Vídeos com HyperFrames.
+Coleção curada de skills open-source no formato `SKILL.md` para agentes de programação com IA, cobrindo Frontend, UI/UX, React, TypeScript, Power BI & Business Intelligence, LGPD & Privacidade de Dados, Cybersegurança, Documentação, Arquitetura, Apresentações (PPTX), Automação de Navegador e Geração de Vídeos com HyperFrames.
 
-## Skills Incluídas (39)
+## Skills Incluídas (49)
 
 ### Frontend, UI/UX & Design Engineering
 - `skills/design-taste-frontend` — Sistema de design frontend opinativo e gate de qualidade (`tasteskill`)
@@ -22,6 +22,18 @@ Coleção curada de skills open-source no formato `SKILL.md` para agentes de pro
 - `skills/webapp-testing` — Testes de aplicações web locais com Playwright
 - `skills/setup-ts-deep-modules` — Arquitetura de módulos profundos com `dependency-cruiser` em TypeScript
 - `skills/typescript-advanced-types` — Generics, conditional types, mapped types e padrões type-safe avançados
+
+### Power BI, Business Intelligence & Data Visualization
+- `skills/powerbi-modeling` — Modelagem semântica no Power BI, star schema, relacionamentos, medidas DAX e RLS
+- `skills/power-bi-dax-optimization` — Otimização de fórmulas DAX para performance, legibilidade e manutenção
+- `skills/power-bi-performance-troubleshooting` — Diagnóstico e tuning de performance em modelos, relatórios e queries do Power BI
+- `skills/power-bi-report-design-consultation` — Design visual, UX/UI, acessibilidade e escolha de gráficos para relatórios e dashboards executivos no Power BI
+- `skills/power-bi-model-design-review` — Revisão arquitetural de modelos de dados Power BI, relacionamentos e oportunidades de otimização
+- `skills/power-query` — Criação, validação, query folding e otimização de expressões Power Query (linguagem M)
+- `skills/data-visualization` — Escolha de gráficos, teoria de cores, acessibilidade e storytelling visual com dados
+- `skills/business-intelligence` — Definição de KPIs, metas, layout de dashboards executivos e revisão de especificações de BI
+- `skills/kpi-framework` — Definição de North Star Metric, drivers de entrada, guardrails e metas calibradas
+- `skills/visuals` — Visuais analíticos com Vega-Lite (`VegaVisual`), KPI Cards, DataGrids, slicers e interatividade
 
 ### LGPD & Privacidade de Dados
 - `skills/lgpd` — Consultor de conformidade com a LGPD (Lei nº 13.709/2018): bases legais, ANPD, DPO, DPIA, consentimento e direitos dos titulares
